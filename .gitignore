@@ -48,3 +48,6 @@ coverage.xml
 # MyPy
 .mypy_cache/
 .dmypy.json
+
+# Notas
+notas.txt
