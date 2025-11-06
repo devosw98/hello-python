@@ -37,7 +37,7 @@ age = "Brais"
 print(name)
 print(age)
 
-# Â¿Forzamos el tipo?
+# ¿Forzamos el tipo?
 address: str = "Mi direcciÃ³n"
 address = True
 address = 5
